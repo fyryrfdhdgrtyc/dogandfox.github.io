@@ -1,0 +1,190 @@
+@font-face {
+    font-family: 'stengazeta';
+    src: url(../fonts/stengazeta.woff2) format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+*{
+    font-family: 'stengazeta', Arial, sans-serif;
+    
+    color: #ffffff;
+    
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #000000;
+}
+
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    width: 1152px;
+    max-width: 60%;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-header{
+    color: #ff0000;
+    font-size: clamp(2pt, 7vw, 40pt);
+    margin: 4vw;
+}
+
+.logo{
+    width: 100%;
+    height: 80px;
+    max-height: 7vw;
+    display: flex;
+
+    align-items: center;
+    gap: 5px;
+    font-size: clamp(2pt, 4.5vw, 24pt);
+}
+
+footer .logo{
+    margin-top: 4vw;
+    justify-content: center;
+}
+.hero-banner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+.hero-banner img {
+    max-width: 100%;
+    opacity: 0.4;
+    z-index: 1;
+}
+
+.hbcontent{
+    position: absolute;
+    font-size: clamp(14pt, 3vw, 32pt); 
+    
+}
+
+.hbcontent .hbcontent h2, .hbcontent p{
+    margin: 10px;
+    background-color: transparent;
+}
+
+.card {
+    display: flex;
+    border-radius: 25px;
+    border: 1px #aaaaaa solid;
+    background-color: transparent;
+}
+
+.cases{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.cases .card {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    width: 364px;
+   
+}
+
+.cases .card:hover{
+    transition: 0.3s;
+    background-color: #220000;
+}
+
+.cases .card:not(:hover){
+    transition: 0.3s;
+}
+
+.cases img{
+        margin-top: 52px;
+        height: 182px;
+        width: 182px;
+        max-width: 90%;
+    }
+
+.cases a{
+    text-decoration: underline;
+    margin-top: 30px;
+    font-size: 24pt;
+    margin-bottom: 0;
+}
+
+.card p{
+    font-size: 18pt;
+    opacity: 0.6;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column ;
+    padding: 25px;
+}
+
+.about{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 4vw;
+}
+
+.about .card{
+    flex-direction: row;
+}
+
+.about img{
+    padding: 25px;
+}
+
+.about h2{
+    font-size: 24pt;
+    margin-bottom: 0;
+}
+
+footer{
+    text-align: center;
+}
+footer p{
+    font-size: clamp(14pt, 3vw, 32pt); 
+    opacity: 0.6;
+}
+
+@media (max-width: 1080px){
+    .logo{
+        justify-content: center;
+    }
+    .wrapper{
+        min-width: 100vw;
+    }
+
+    .cases .card, .about .card{
+        width: 95%;
+    }
+    .cases{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+@media (max-width: 700px) {
+    .about img{
+        display: none;
+    }
+}
